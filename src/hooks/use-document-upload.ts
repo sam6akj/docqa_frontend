@@ -11,8 +11,6 @@ export type DocumentUploadState = {
   isUploading: boolean;
 };
 
-// Upload state lives in one place so the sidebar button and the big
-// drop-zone can share it (and never run two uploads at once).
 export function useDocumentUpload(onUploaded: (doc: DocumentRecord) => void): DocumentUploadState {
   const [progress, setProgress] = useState<number | null>(null);
   const [fileName, setFileName] = useState<string | null>(null);

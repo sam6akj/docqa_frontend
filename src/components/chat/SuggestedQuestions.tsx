@@ -3,8 +3,6 @@ import { cn } from "@/lib/utils";
 
 type Suggestion = { icon: LucideIcon; title: string; question: string };
 
-// Three general-purpose starters that work for almost any PDF.
-// Edit these freely: clicking a card sends `question` as-is.
 export const SUGGESTED_QUESTIONS: Suggestion[] = [
   {
     icon: ScrollText,

@@ -18,7 +18,6 @@ export function ChatComposer({
 }) {
   const ref = useRef<HTMLTextAreaElement>(null);
 
-  // Grow with content up to the max-height set in the className below.
   useEffect(() => {
     const el = ref.current;
     if (!el) return;

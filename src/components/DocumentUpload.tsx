@@ -21,7 +21,7 @@ function HiddenPdfInput({
       onChange={(e) => {
         const file = e.target.files?.[0];
         if (file) onFile(file);
-        e.target.value = ""; // allow re-selecting the same file
+        e.target.value = "";
       }}
     />
   );

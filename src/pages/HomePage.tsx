@@ -23,8 +23,6 @@ export default function HomePage() {
       .finally(() => setIsLoading(false));
   }, []);
 
-  // While any document is still being processed, poll so it flips to "ready"
-  // without the user having to refresh the page.
   const hasProcessing = documents.some((d) => d.status === "processing");
   useEffect(() => {
     if (!hasProcessing) return;
@@ -55,7 +53,6 @@ export default function HomePage() {
       />
       <SidebarInset className="h-svh overflow-hidden">
         {selected ? (
-          // key resets the conversation when switching documents
           <Chat key={selected.id} document={selected} />
         ) : (
           <EmptyWorkspace documents={documents} upload={upload} onSelect={setSelectedId} />

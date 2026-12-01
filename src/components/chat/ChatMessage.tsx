@@ -44,8 +44,8 @@ function CopyButton({ text }: { text: string }) {
       await navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 1800);
-    } catch {
-      /* clipboard unavailable (e.g. insecure context) */
+    } catch(error) {
+      throw error;
     }
   }
 
